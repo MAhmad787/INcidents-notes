@@ -1,0 +1,17 @@
+# No build step: Netlify just publishes the repo as-is.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    X-Robots-Tag = "noindex, nofollow"
+
+# Serve raw reports as plain text so opening one directly never renders it.
+[[headers]]
+  for = "/reports/*"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
