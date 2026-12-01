@@ -11,9 +11,9 @@
   /* CONFIG: point this at your GitHub repo (the repo must be public).   */
   /* ================================================================== */
   var CONFIG = {
-    owner: '',        // your GitHub username, e.g. 'johndoe'
-    repo: '',         // repository name, e.g. 'malware-notes'
-    branch: 'main',
+    owner: 'MAhmad787',       // your GitHub username
+    repo: 'INcidents-notes',  // repository name
+    branch: 'master',
     dir: 'reports'
   };
 
